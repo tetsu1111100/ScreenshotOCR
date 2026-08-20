@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ScreenshotOCR.App/ScreenshotOCR.App.csproj" />
+    <Project Path="src/ScreenshotOCR.Capture/ScreenshotOCR.Capture.csproj" />
+    <Project Path="src/ScreenshotOCR.Core/ScreenshotOCR.Core.csproj" />
+    <Project Path="src/ScreenshotOCR.Ocr/ScreenshotOCR.Ocr.csproj" />
+  </Folder>
+</Solution>
